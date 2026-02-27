@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stateagentgraph"
+version = "0.1.0"
+authors = [
+  { name="Swagat Panda", email="swagat.576@gmail.com" },
+]
+description = "A generic framework connecting Mermaid State Machines with LLM reasoning."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "openai>=1.40.0",
+    "pydantic>=2.0.0"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/swagat-panda/StateAgentGraph"
+"Bug Tracker" = "https://github.com/swagat-panda/StateAgentGraph/issues"
